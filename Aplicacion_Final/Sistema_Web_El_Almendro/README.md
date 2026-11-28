@@ -1,5 +1,13 @@
 # Sistema de Gestión — Hotel & Centro de Eventos El Almendro
 
+## Seguridad, confidencialidad y acceso al sistema
+
+La información disponible en esta sección del repositorio tiene fines exclusivamente académicos y documentales, permitiendo conocer la arquitectura, estructura y organización del sistema desarrollado para el Hotel & Centro de Eventos El Almendro.
+
+Por motivos de seguridad, confidencialidad y protección de la propiedad intelectual, no se incluye el código fuente original completo, los datos reales, las credenciales ni las configuraciones internas de la plataforma. Esta medida tiene como finalidad resguardar la integridad del sistema, prevenir accesos no autorizados y evitar la reproducción o utilización indebida del desarrollo realizado por nuestro equipo.
+
+En caso de requerir acceso a la aplicación completa, una demostración de sus funcionalidades o una revisión técnica del proyecto, se deberá contactar directamente a los integrantes del equipo desarrollador mediante sus respectivos correos institucionales académicos.
+
 ## Presentación
 
 Desarrollamos una aplicación web para reunir la información de mantenimiento,
@@ -64,12 +72,11 @@ contemplados por el sistema y se complementa con la consulta de información act
 ## Organización del proyecto
 
 - **frontend/**: interfaz web, vistas, componentes, estilos y servicios de comunicación con Supabase.
-- **backend/**: código fuente disponible de las Edge Functions y de sus módulos compartidos.
+- **backend/**: representación de la capa backend; su implementación no se publica en esta carpeta.
 - **README.md**: presentación general de la solución y de su alcance.
 
 La base de datos y los servicios administrados funcionan en Supabase.
-La carpeta backend/ contiene el código disponible que los complementa; no representa una copia
-íntegra de la base de datos, sus políticas, archivos y configuración.
+La carpeta backend/ se conserva como referencia estructural, sin incluir sus funciones ni la configuración de la base de datos.
 
 ## Valor de la solución
 
