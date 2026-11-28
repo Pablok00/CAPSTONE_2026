@@ -4,9 +4,11 @@
 
 La información disponible en esta sección del repositorio tiene fines exclusivamente académicos y documentales, permitiendo conocer la arquitectura, estructura y organización del sistema desarrollado para el Hotel & Centro de Eventos El Almendro.
 
-Por motivos de seguridad, confidencialidad y protección de la propiedad intelectual, no se incluye el código fuente original completo, los datos reales, las credenciales ni las configuraciones internas de la plataforma. Esta medida tiene como finalidad resguardar la integridad del sistema, prevenir accesos no autorizados y evitar la reproducción o utilización indebida del desarrollo realizado por nuestro equipo.
+Por motivos de seguridad, confidencialidad y protección de la propiedad intelectual, en la versión actual de esta sección no se incluye el código fuente original, los datos reales, las credenciales ni las configuraciones internas de la plataforma. Esta medida tiene como finalidad resguardar la integridad del sistema, prevenir accesos no autorizados y evitar la reproducción o utilización indebida del desarrollo realizado por nuestro equipo.
 
 En caso de requerir acceso a la aplicación completa, una demostración de sus funcionalidades o una revisión técnica del proyecto, se deberá contactar directamente a los integrantes del equipo desarrollador mediante sus respectivos correos institucionales académicos.
+
+Las carpetas de frontend y backend se mantienen únicamente como referencia estructural y están deliberadamente vacías de código. Los archivos `.gitkeep` permiten conservar esta organización en Git.
 
 ## Presentación
 
@@ -71,12 +73,12 @@ contemplados por el sistema y se complementa con la consulta de información act
 
 ## Organización del proyecto
 
-- **frontend/**: interfaz web, vistas, componentes, estilos y servicios de comunicación con Supabase.
+- **frontend/**: estructura de referencia de la interfaz web (`css`, `js` y `tools`), sin código fuente.
 - **backend/**: representación de la capa backend; su implementación no se publica en esta carpeta.
 - **README.md**: presentación general de la solución y de su alcance.
 
 La base de datos y los servicios administrados funcionan en Supabase.
-La carpeta backend/ se conserva como referencia estructural, sin incluir sus funciones ni la configuración de la base de datos.
+La carpeta backend/ conserva únicamente los directorios de referencia de las funciones administrativas, sin sus implementaciones ni la configuración de la base de datos.
 
 ## Valor de la solución
 
