@@ -1,42 +1,79 @@
-# Sistema web de Obras, Mantención y Mejoras
+# Sistema de Gestión — Hotel & Centro de Eventos El Almendro
 
-**Hotel & Centro de Eventos El Almendro — Equipo BPB**
+## Presentación
 
-Código fuente de la aplicación web desarrollada para centralizar el registro y seguimiento de mantenciones, solicitudes, tareas, inventario, obras y mejoras del hotel.
+Desarrollamos una aplicación web para reunir la información de mantenimiento,
+las solicitudes internas, las tareas y los recursos del Hotel & Centro de Eventos El Almendro.
+Integramos estas áreas en un espacio común para facilitar la consulta y el seguimiento del trabajo.
 
-## Tecnologías
+El sistema está orientado a la administración y al personal que participa en la operación del hotel.
+Cada usuario accede a la información y a las acciones que corresponden a sus permisos.
 
-- **HTML, CSS y JavaScript:** interfaz y funcionalidades.
-- **Supabase y PostgreSQL:** autenticación, persistencia de datos y operaciones autorizadas.
-- **Vercel:** alojamiento web.
+## Objetivo del proyecto
 
-## Archivos principales
+Buscamos reducir la dispersión de antecedentes y facilitar la coordinación de las actividades diarias.
+Centralizamos registros operativos, documentación y antecedentes históricos para que las decisiones
+puedan apoyarse en información organizada y accesible.
 
-| Ruta | Propósito |
-|---|---|
-| `index.html` | Página principal de la plataforma |
-| `login.html` | Inicio de sesión |
-| `registrar.html` | Registro de usuarios |
-| `recuperar-password.html` | Recuperación de contraseña |
-| `js/` | Módulos, vistas, servicios y configuración del cliente |
-| `css/` | Estilos de la aplicación |
-| `publicacion/` | Copia de archivos utilizada durante desarrollo y revisiones |
-| `docs/` | Documentación técnica y seguimiento de cambios |
+La solución permite distinguir necesidades pendientes, trabajos en curso y registros finalizados,
+sin confundir los datos históricos con las existencias o los estados operativos actuales.
 
-## Ejecución local
+## Funcionalidades del sistema
 
-1. Abra esta carpeta en Visual Studio Code.
-2. Inicie un servidor HTTP local, por ejemplo mediante Live Server.
-3. Acceda a `login.html` desde el navegador.
+| Módulo | Utilidad para el hotel |
+| --- | --- |
+| Dashboard y resumen operativo | Reúne indicadores disponibles, acceso a las áreas de trabajo y un calendario de tareas para facilitar la revisión de pendientes. |
+| Mantenciones generales | Permite consultar fichas de elementos, registrar trabajos y revisar sus antecedentes, manteniendo separados los registros operativos y los históricos. |
+| Guía preventiva | Organiza recomendaciones y contenidos de mantenimiento preventivo para su consulta y administración por personal autorizado. |
+| Solicitudes internas | Permite registrar necesidades, revisar solicitudes y dejar constancia de su aprobación o rechazo. |
+| Mantenciones reactivas | Vincula las solicitudes aprobadas con la atención del trabajo, su asignación, cambios de estado, cierre y reapertura cuando corresponde. |
+| Tareas y calendario | Organiza tareas con fechas límite, responsables y avances; permite consultar pendientes, vencimientos, trabajos completados y su historial. |
+| Inventario y bodegas | Gestiona productos, existencias iniciales, entradas y salidas; permite consultar movimientos y distinguirlos de los inventarios históricos. |
+| Trabajadores y documentación | Reúne fichas laborales y documentos asociados, con opciones de carga, consulta y descarga según los permisos disponibles. |
+| Áreas operativas | Permite consultar máquinas, baños, televisores, controles, puertas y fosas, con sus registros específicos y ubicaciones. |
+| Jardinería | Organiza la consulta de sectores, trabajos documentados, pautas de riego y labores complementarias, sin convertir las pautas en trabajos ejecutados. |
+| Prevención | Reúne cartas de planificación y documentación de prevención, con funciones de administración para los perfiles autorizados. |
+| Mejoras y remodelaciones | Facilita la consulta de proyectos, tareas, estados y avances, con representación de la planificación mediante cartas Gantt. |
+| Administración y acceso | Gestiona cuentas, aprobación de accesos y delegaciones administrativas, con controles que distinguen los permisos de cada perfil. |
+| Avisos e historiales | Muestra avisos sobre determinadas solicitudes y permite consultar la evolución de tareas y mantenciones, conservando sus antecedentes. |
 
-La aplicación utiliza servicios alojados de Supabase. **La ejecución local de la interfaz no crea un backend aislado**; cualquier prueba que modifique datos debe utilizar un entorno y cuentas autorizados.
+Las acciones de cada módulo dependen del perfil del usuario y de los servicios habilitados.
+Los contenidos preventivos documentan recomendaciones; no representan por sí solos trabajos realizados.
 
-## Documentación
+## Tecnologías y arquitectura
 
-- [Manual de usuario por rol](../../Documentacion_Por_Fases/Fase_3_Implementacion_y_Cierre/03_Manuales_y_Despliegue/01_Manual_Usuario_por_Rol.docx)
-- [Guía de implementación y despliegue](../../Documentacion_Por_Fases/Fase_3_Implementacion_y_Cierre/03_Manuales_y_Despliegue/02_Guia_Implementacion_y_Despliegue.docx)
-- [Plan de pruebas y validación](../../Documentacion_Por_Fases/Fase_3_Implementacion_y_Cierre/02_Pruebas_y_Validacion/03_Plan_de_Pruebas_y_Validacion.docx)
-- [Estado técnico del proyecto](docs/ESTADO_PROYECTO.md)
-- [Bitácora técnica](docs/BITACORA_CAMBIOS.md)
+Organizamos la solución en una interfaz web y servicios centralizados en Supabase.
+Esta separación permite mantener las pantallas y las operaciones de datos en componentes diferenciados.
 
-El código aquí incorporado corresponde a la copia académica de la aplicación. Para reproducir un despliegue se deben verificar la configuración vigente de Vercel, la conexión a Supabase y las pruebas correspondientes.
+| Tecnología | Función dentro de la solución |
+| --- | --- |
+| HTML, CSS y JavaScript | Construyen las pantallas, los formularios y la interacción de la aplicación en el navegador. |
+| Tailwind CSS | Aporta estilos para organizar la presentación de los componentes de la interfaz. |
+| Supabase y PostgreSQL | Proporcionan los servicios backend y el almacenamiento estructurado de la información. |
+| Supabase Auth | Gestiona la autenticación de las cuentas que acceden al sistema. |
+| Políticas RLS y funciones SQL | Aplican reglas de acceso a los datos y validaciones de las operaciones en el servidor. |
+| Supabase Storage | Almacena documentos laborales y de prevención con controles de acceso. |
+| Edge Functions | Complementan el backend con operaciones administrativas específicas de cuentas y documentos. |
+| Realtime | Comunica determinados cambios entre sesiones para actualizar información relacionada con solicitudes y mantenciones reactivas. |
+| Vercel | Plataforma de despliegue de la interfaz web estática; Supabase mantiene los servicios y los datos. |
+
+La autorización de las operaciones corresponde al backend: los controles visibles de la interfaz
+acompañan esas reglas, pero no las sustituyen. La actualización entre sesiones se aplica a los cambios
+contemplados por el sistema y se complementa con la consulta de información actualizada.
+
+## Organización del proyecto
+
+- **frontend/**: interfaz web, vistas, componentes, estilos y servicios de comunicación con Supabase.
+- **backend/**: código fuente disponible de las Edge Functions y de sus módulos compartidos.
+- **README.md**: presentación general de la solución y de su alcance.
+
+La base de datos y los servicios administrados funcionan en Supabase.
+La carpeta backend/ contiene el código disponible que los complementa; no representa una copia
+íntegra de la base de datos, sus políticas, archivos y configuración.
+
+## Valor de la solución
+
+Con esta herramienta buscamos facilitar la coordinación del personal, ordenar la documentación
+y dar continuidad al seguimiento de las operaciones del hotel. Reunir solicitudes, trabajos,
+responsables y antecedentes permite consultar qué necesita atención y conservar el contexto
+de las decisiones, apoyando una gestión más organizada del establecimiento.

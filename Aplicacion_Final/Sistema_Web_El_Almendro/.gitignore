@@ -29,7 +29,7 @@ HANDOFF_MANTENCION_GENERAL.md
 ARCHITECTURA_3_CAPAS.md
 
 # Metadatos/cache locales de Supabase CLI; no publicar vinculos locales.
-supabase/.temp/
+backend/supabase/.temp/
 
 # Estado local del desarrollador y resultados de pruebas, no fuentes del equipo.
 .vscode/
