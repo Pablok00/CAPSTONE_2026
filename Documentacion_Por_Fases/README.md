@@ -8,4 +8,4 @@ Documentación de apoyo organizada según las tres fases académicas:
 
 **Scrum** es el marco de gestión; las fases son hitos académicos y no deben confundirse con los sprints.
 
-Los productos formalmente presentados se conservan en [Entregas grupales](../Entregas_Grupales/README.md); las autoevaluaciones y diarios permanecen en las carpetas AVA.
+Las entregas académicas están en [Fase 1](../Entregas_Fase_1/), [Fase 2](../Entregas_Fase_2/) y [Fase 3](../Entregas_Fase_3/).
